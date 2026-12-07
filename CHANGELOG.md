@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.8](https://github.com/OneLiteFeatherNET/Guira/compare/0.10.7...0.10.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.8.11 ([#119](https://github.com/OneLiteFeatherNET/Guira/issues/119)) ([ff9897d](https://github.com/OneLiteFeatherNET/Guira/commit/ff9897d41067c9f09cb0618a4a935e871f9d2dde))
+
 ## [0.10.7](https://github.com/OneLiteFeatherNET/Guira/compare/0.10.6...0.10.7) (2026-12-07)
 
 
