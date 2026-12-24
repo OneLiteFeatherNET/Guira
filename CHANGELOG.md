@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.12.0](https://github.com/OneLiteFeatherNET/Guira/compare/0.11.1...0.12.0) (2026-12-24)
+
+
+### Features
+
+* **deps:** update dependency net.theevilreaper:aves to v1.18.0 ([#131](https://github.com/OneLiteFeatherNET/Guira/issues/131)) ([ededc01](https://github.com/OneLiteFeatherNET/Guira/commit/ededc01b0e5e1a1762319dcd9bdc11f54af3d6e1))
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.10.0 ([#129](https://github.com/OneLiteFeatherNET/Guira/issues/129)) ([2c28bb3](https://github.com/OneLiteFeatherNET/Guira/commit/2c28bb3b73c8dd3f4e230c56c4a279510ba3f062))
+
 ## [0.11.1](https://github.com/OneLiteFeatherNET/Guira/compare/0.11.0...0.11.1) (2026-12-08)
 
 
